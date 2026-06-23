@@ -7,4 +7,5 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  base: '/Hooks/',   // 👈 YEH LINE ADD KI HAI (EXACT YAHI)
 })
